@@ -1,0 +1,2 @@
+# raster-digital-divide
+Design a geospatial analysis pipeline that measures the territorial digital divide in the Cusco region, Peru, by cross-referencing two satellite-derived raster datasets: NASA nighttime lights (VNL 2025) as a proxy for urbanization, and mobile network coverage density (OSIPTEL 2019, 50 m kernel) as a proxy for internet access. The analysis must produce four thematic maps and a classification layer, exposing inequality patterns between connected urban zones and digitally excluded rural areas.

@@ -1,0 +1,17 @@
+# Data files (large rasters)
+data/
+*.tif
+*.tiff
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
